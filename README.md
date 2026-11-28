@@ -9,8 +9,8 @@ React · Next.js · React Native · Node · PostgreSQL
 **Open to full-time roles and freelance projects.**
 
 [![Email](https://img.shields.io/badge/Email-chris@fullstackcaveman.com-2563EB?style=flat-square&logo=gmail&logoColor=white)](mailto:chris@fullstackcaveman.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-fullstackcaveman-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fullstackcaveman/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-fullstackcaveman.com-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://www.fullstackcaveman.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fullstackcaveman-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/fullstackcaveman/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-fullstackcaveman.com-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://fullstackcaveman.com/)
 
 </div>
 
@@ -67,7 +67,7 @@ A fast, SEO-friendly real estate site with property listings, search and filteri
 ## 🤝 Work With Me
 
 - **Hiring?** I'm looking for full-stack or product-engineering roles where I can own features end to end.
-- **Need a build?** I take freelance projects, from marketing sites to full mobile and web products, through [Fullstackcaveman Software LLC](https://www.fullstackcaveman.com/).
+- **Need a build?** I take freelance projects, from marketing sites to full mobile and web products, through [Fullstackcaveman Software LLC](https://fullstackcaveman.com/).
 
 📫 **[chris@fullstackcaveman.com](mailto:chris@fullstackcaveman.com)**
 
