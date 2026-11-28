@@ -33,7 +33,7 @@ A mobile app for finding free campsites, water, dumps, propane, and legal overni
 ![Redis](https://img.shields.io/badge/-Redis%20%2B%20BullMQ-333333?style=flat-square&logo=redis)
 
 <p align="center">
-  <img src="assets/tk-propane-exchange-locations.jpg" alt="TerrainKit offline map showing propane exchange locations" width="220">
+  <img src="assets/tk-map-clusters.jpg" alt="TerrainKit map with clustered campsite markers across the western US" width="220">
   &nbsp;
   <img src="assets/tk-trip-wizard-along-the-route-base.jpg" alt="TerrainKit trip planner showing stops along a route" width="220">
   &nbsp;
