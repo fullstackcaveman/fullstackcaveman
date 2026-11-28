@@ -32,6 +32,14 @@ A mobile app for finding free campsites, water, dumps, propane, and legal overni
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat-square&logo=postgresql)
 ![Redis](https://img.shields.io/badge/-Redis%20%2B%20BullMQ-333333?style=flat-square&logo=redis)
 
+<p align="center">
+  <img src="assets/tk-propane-exchange-locations.jpg" alt="TerrainKit offline map showing propane exchange locations" width="220">
+  &nbsp;
+  <img src="assets/tk-trip-wizard-along-the-route-base.jpg" alt="TerrainKit trip planner showing stops along a route" width="220">
+  &nbsp;
+  <img src="assets/tk-wildfire-perimeter-details.jpg" alt="TerrainKit wildfire perimeter layer with containment details" width="220">
+</p>
+
 ### [Painted Sky Realty](https://paintedskyrealtymt.com): real estate website
 
 _Live in production._
@@ -47,6 +55,12 @@ A fast, SEO-friendly real estate site with property listings, search and filteri
 ![Playwright](https://img.shields.io/badge/-Playwright-333333?style=flat-square&logo=playwright)
 ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat-square&logo=docker)
 
+<p align="center">
+  <a href="https://paintedskyrealtymt.com">
+    <img src="assets/painted-sky-home.png" alt="Painted Sky Realty home page" width="720">
+  </a>
+</p>
+
 > The source for both projects is private. I'm happy to walk through the code and architecture on a call.
 
 ---
@@ -61,6 +75,16 @@ A fast, SEO-friendly real estate site with property listings, search and filteri
 | **Backend**          | ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat-square&logo=nodedotjs&logoColor=339933) ![Fastify](https://img.shields.io/badge/-Fastify-333333?style=flat-square&logo=fastify) ![Express](https://img.shields.io/badge/-Express-333333?style=flat-square&logo=express) ![JWT](https://img.shields.io/badge/-JWT-333333?style=flat-square&logo=jsonwebtokens&logoColor=white)                                                                                                                                                                    |
 | **Data**             | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat-square&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat-square&logo=mongodb) ![Redis](https://img.shields.io/badge/-Redis-333333?style=flat-square&logo=redis) ![Prisma](https://img.shields.io/badge/-Prisma-333333?style=flat-square&logo=prisma)                                                                                                                                                                                                     |
 | **Tooling & Deploy** | ![Git](https://img.shields.io/badge/-Git-333333?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat-square&logo=github) ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat-square&logo=docker) ![Playwright](https://img.shields.io/badge/-Playwright-333333?style=flat-square&logo=playwright) ![Vercel](https://img.shields.io/badge/-Vercel-333333?style=flat-square&logo=vercel) ![DigitalOcean](https://img.shields.io/badge/-DigitalOcean-333333?style=flat-square&logo=digitalocean&logoColor=0080FF) |
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=fullstackcaveman&theme=dark&hide_border=true&background=0D1117" alt="GitHub contribution streak">
+</p>
+
+<p align="center"><sub>Includes contributions to private repositories.</sub></p>
 
 ---
 
